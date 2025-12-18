@@ -1,0 +1,2 @@
+export { CarDetailsScreen } from './CarDetailsScreen';
+
